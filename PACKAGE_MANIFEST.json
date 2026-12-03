@@ -1,0 +1,15 @@
+{
+  "package": "VERITY_ALISA_AI_B2B_SAAS_STARTUP",
+  "version": "1.1.0",
+  "product": "VERITY ALISA AI",
+  "positioning": "B2B SaaS Startup",
+  "powered_by": [
+    "1C:Enterprise",
+    "DeepSeek API",
+    "Moonshot Kimi API"
+  ],
+  "runtime_rule": "1C:Enterprise only; no separate app backend or frontend runtime",
+  "file_count_before_manifest": 63,
+  "created_at": "2026-12-03",
+  "first_run": "Copy ZIP into project root; open Codex in project root; paste CODEX_FIRST_MESSAGE.md"
+}

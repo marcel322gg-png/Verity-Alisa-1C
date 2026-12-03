@@ -1,0 +1,2 @@
+asset_id,relative_path,asset_type,source,prompt_or_reference,created_at,sha256,status
+verity-mascot-master,assets/generated/verity_mascot_master.png,image,OpenAI ImageGen,Yellow spherical smiley with oversized toothy grin; generated for this project,2026-12-03,5eabef6b3a490d0e79dbef07378e889d43e0ab848021c294ef1c1b46f6b3e603,reference-master-review-required
